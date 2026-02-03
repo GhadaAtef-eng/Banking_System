@@ -1,0 +1,1 @@
+export {default as transRouter} from './trans.controller.js'
